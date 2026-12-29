@@ -1,0 +1,17 @@
+# Python environment & auto-generated cache
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large data & model files (rebuilt by our code, too big for GitHub)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+models/*.joblib
+models/*.pkl
+!models/.gitkeep
+
+# Private passwords / DB credentials
+.env
